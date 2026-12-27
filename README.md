@@ -17,6 +17,7 @@ KiCad symbols, footprints and 3D models for ready-made modules.
 | TP4056 USB-C Li-ion charger | `TP4056_USB-C_Module` |
 | TTP223 touch sensor | `TTP223_Touch_Module` |
 | 1.3" OLED display, 128x64, I2C (SH1106) | `OLED_1.3in_SH1106_I2C` |
+| 0.96" OLED display, 128x64, I2C (SSD1315) | `OLED_0.96in_SSD1315_I2C` |
 
 There is also a folder for each part, if you only want one of them. Each folder contains:
 
