@@ -16,6 +16,7 @@ KiCad symbols, footprints and 3D models for ready-made modules.
 | ESP32-C3 Super Mini dev board | `ESP32-C3_SuperMini` |
 | TP4056 USB-C Li-ion charger | `TP4056_USB-C_Module` |
 | TTP223 touch sensor | `TTP223_Touch_Module` |
+| 1.3" OLED display, 128x64, I2C (SH1106) | `OLED_1.3in_SH1106_I2C` |
 
 There is also a folder for each part, if you only want one of them. Each folder contains:
 
