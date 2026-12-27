@@ -19,6 +19,7 @@ KiCad symbols, footprints and 3D models for ready-made modules.
 | 1.3" OLED display, 128x64, I2C (SH1106) | `OLED_1.3in_SH1106_I2C` |
 | 0.96" OLED display, 128x64, I2C (SSD1315) | `OLED_0.96in_SSD1315_I2C` |
 | 1.8" TFT colour display, 128x160, SPI (ST7735), SD slot | `TFT_1.8in_ST7735_SPI` |
+| 1.28" round TFT colour display, 240x240, SPI (GC9A01) | `TFT_1.28in_Round_GC9A01_SPI` |
 
 There is also a folder for each part, if you only want one of them. Each folder contains:
 
